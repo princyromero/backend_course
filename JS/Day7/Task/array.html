@@ -1,0 +1,42 @@
+<script>
+    // Task1
+
+const marks = [45, 60, 75];
+
+const updatedMarks = marks.map((mark) => {
+    return mark + 5;
+});
+
+updatedMarks.forEach((mark) => {
+    console.log(mark);
+});
+
+
+// Task2
+
+
+const cart = [
+    { name: "Keyboard", price: 800, quantity: 2 },
+    { name: "Mouse", price: 500, quantity: 0 },
+    { name: "Headset", price: 1200, quantity: 1 }
+];
+
+const selectedProducts = cart.filter((product) => {
+    return product.quantity > 0;
+});
+
+const productDetails = selectedProducts.map((product) => {
+    return {name: product.name,subtotal: product.price * product.quantity
+    };
+});
+
+const finalBill = productDetails.reduce((total, product) => {
+    return total + product.subtotal;
+}, 0);
+
+console.log(productDetails);
+console.log("Final Bill" + finalBill);
+
+
+
+</script>
